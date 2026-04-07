@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sarathy Bio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            color: white;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            width: 300px;
+            animation: fadeZoom 1s ease;
+            animation: fadeZoom 0.8s ease-out;
+        }
+
+        img {
+            width: 130px;
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 28px;
+        }
+
+        p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: block;
+            margin: 12px auto;
+            padding: 12px;
+            width: 80%;
+            color: white;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 15px rgba(255,75,43,0.7);
+        }
+
+        .btn.whatsapp {
+            background: linear-gradient(to right, #25D366, #128C7E);
+        }
+        @keyframes fadeZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="profile.jpg">
+
+        <h1>Hi, I'm Sarathy 👋</h1>
+
+        <p>🥊 Boxing | Fighting</p>
+
+        <p>🎮 I love video games & outdoor games</p>
+
+        <!-- Buttons -->
+        <a href="https://instagram.com/spxrk_sarx_13" target="_blank" class="btn">📸 Instagram</a>
+        <a href="https://wa.me/917708499197" target="_blank" class="btn whatsapp">💬 WhatsApp</a>
+
+    </div>
+
+</body>
+</html>
